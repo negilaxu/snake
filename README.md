@@ -2,7 +2,7 @@
 
 A mouse-driven generative typography sketch built with p5.js. Move the pointer to create a wavy trail of rotating letters that spells out a quote.
 
-> **Quote context:** The line is attributed in the source to Ichigo Kurosaki from *Bleach* and reflects on not getting caught up in hypothetical outcomes.
+>The quote is attributed in the source to Ichigo Kurosaki from *Bleach* and reflects on not getting caught up in hypothetical outcomes.
 
 ## Features
 
