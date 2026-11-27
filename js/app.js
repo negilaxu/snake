@@ -36,9 +36,12 @@ function mouseMoved() {
 
   if (distance > 40) {
     line.push(currentPoint);
+
     letters.push(new Letter(choices[choiceNum], currentPoint, rotation));
     letters = letters.slice(-1 * choices.length);
+
     lastPoint = currentPoint;
+    
     choiceNum = choiceNum + 1;
     if (choiceNum > choices.length - 1) {
       choiceNum = 0;
