@@ -28,9 +28,15 @@ function mouseMoved() {
     distance = p5.Vector.dist(lastPoint, currentPoint);
   }
 
+  let rotation = 0;
+  if (lastPoint) {
+    let diffVector = currentPoint.copy().sub(lastPoint);
+    rotation = diffVector.heading();
+  }
+
   if (distance > 40) {
     line.push(currentPoint);
-    letters.push(new Letter(choices[choiceNum], currentPoint));
+    letters.push(new Letter(choices[choiceNum], currentPoint, rotation));
     letters = letters.slice(-1 * choices.length);
     lastPoint = currentPoint;
     choiceNum = choiceNum + 1;
