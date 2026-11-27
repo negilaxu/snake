@@ -1,7 +1,8 @@
 class Snake {
-  constructor() {
+  constructor(maxLength) {
     this.points = [];
-    this.maxLength = this.maxLength;
+    this.maxLength = maxLength;
+    this.time = 0;
   }
 
   push(point) {
@@ -15,8 +16,11 @@ class Snake {
     stroke('#fff');
     beginShape();
     this.points.forEach(point => {
-      vertex(point.x, point.y);
+      let n = noise(point.x, point.y, this.time) * 50 - 25;
+      vertex(point.x + n, point.y + n);
     });
     endShape();
+
+    this.time = this.time + 0.01;
   }
 }
