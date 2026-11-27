@@ -1,11 +1,12 @@
 class Snake {
   constructor() {
     this.points = [];
+    this.maxLength = this.maxLength;
   }
 
   push(point) {
     this.points.push(point);
-    this.points = this.points.slice(-50);
+    this.points = this.points.slice(-1 * this.maxLength);
   }
 
   draw() {
