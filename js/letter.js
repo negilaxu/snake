@@ -1,14 +1,19 @@
 class Letter {
-  constructor(text, position) {
+  constructor(text, position, rotation) {
     this.text = text;
     this.position = position;
+    this.rotation = rotation;
   }
   draw() {
     textSize(64);
     textFont('Inconsolata');
-    textAlign(CENTER, CENTER)
+    textAlign(CENTER, CENTER);
     noStroke();
     fill('#111118');
-    text(this.text, this.position.x, this.position.y);
+    push();
+    translate(this.position.x, this.position.y);
+    rotate(this.rotation);
+    text(this.text, 0, 0);
+    pop();
   }
 }
