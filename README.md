@@ -16,6 +16,9 @@ A mouse-driven generative typography sketch built with p5.js. Move the pointer t
 2. Open `index.html` in a browser.
 3. Move the pointer across the page to draw.
 
+> [!NOTE]
+> This project is currently made for desktop and does not support mobile touch interactions yet.
+
 There is no build step or package installation. The page loads p5.js from jsDelivr and Inconsolata from Google Fonts, so an internet connection is required.
 
 ## Built with
