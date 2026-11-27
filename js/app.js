@@ -2,6 +2,7 @@ let line;
 let lastPoint;
 let letters;
 let choices;
+let choiceNum;
 
 function setup() {
   createCanvas(windowWidth, windowHeight);
@@ -41,7 +42,7 @@ function mouseMoved() {
     letters = letters.slice(-1 * choices.length);
 
     lastPoint = currentPoint;
-    
+
     choiceNum = choiceNum + 1;
     if (choiceNum > choices.length - 1) {
       choiceNum = 0;
